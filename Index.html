@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoTracker Pro - Monitoreo de Criptomonedas</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CryptoTracker Pro</h1>
+            <p class="subtitle">Monitoreo en tiempo real de criptomonedas</p>
+        </div>
+        
+        <div class="controls">
+            <button id="fetchBtn" onclick="fetchCryptoPrices()">
+                <span>🔄</span>
+                Actualizar Precios
+            </button>
+            <button id="autoRefreshBtn" onclick="toggleAutoRefresh()">
+                <span>⏰</span>
+                Auto Actualizar
+            </button>
+        </div>
+
+        <div id="loadingDiv" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Obteniendo precios actuales...</p>
+        </div>
+
+        <div id="errorDiv" class="error" style="display: none;"></div>
+
+        <div id="cryptoGrid" class="crypto-grid"></div>
+
+        <div id="lastUpdate" class="last-update"></div>
+    </div>
+
+    <script src="JavaScript.js"></script>
+</body>
+</html>
